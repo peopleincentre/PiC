@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://peopleincentre.github.io/PiC/sitemap-index.xml
+# AI agents: see /llms.txt for a machine-readable index of this site,
+# with links to full text, JSON, and per-entry Markdown mirrors.
+Sitemap: https://www.peopleincentre.org/sitemap-index.xml

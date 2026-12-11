@@ -88,6 +88,24 @@ const breadcrumbJsonLd = {
   "@id": `${siteUrl}work/projects/${project.id}/#breadcrumb`,
   itemListElement: breadcrumbItems,
 };
+
+const projectJsonLd = {
+  "@type": "Article",
+  "@id": `${siteUrl}work/projects/${project.id}/#article`,
+  headline: title,
+  description: description || summary,
+  ...(startYear ? { datePublished: `${startYear}-01-01` } : {}),
+  publisher: { "@id": `${siteUrl}#organization` },
+  mainEntityOfPage: `${siteUrl}work/projects/${project.id}/`,
+  ...(partners?.length
+    ? {
+        about: partners.map((partner) => ({
+          "@type": "Organization",
+          name: partner,
+        })),
+      }
+    : {}),
+};
 ---
 
 <BaseLayout
@@ -95,8 +113,15 @@ const breadcrumbJsonLd = {
   description={description || summary}
   image={coverImage?.src}
   type="article"
-  jsonLd={[breadcrumbJsonLd]}
+  jsonLd={[breadcrumbJsonLd, projectJsonLd]}
 >
+  <link
+    slot="head"
+    rel="alternate"
+    type="text/markdown"
+    href={`${base}content/projects/${project.id}.md`}
+    title="Markdown version"
+  />
 
   <div class="project-page">
 

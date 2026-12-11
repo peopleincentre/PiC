@@ -6,11 +6,22 @@ import { getCollection } from "astro:content";
 const reports = (await getCollection("annual-reports")).sort(
   (a, b) => b.data.year - a.data.year
 );
+
+const siteUrl = new URL(import.meta.env.BASE_URL, Astro.site).toString();
+const reportsJsonLd = reports.map((report) => ({
+  "@type": "CreativeWork",
+  name: report.data.title,
+  datePublished: String(report.data.year),
+  ...(report.data.summary ? { description: report.data.summary } : {}),
+  url: report.data.pdf,
+  publisher: { "@id": `${siteUrl}#organization` },
+}));
 ---
 
 <BaseLayout
   title="Annual Reports"
   description="Year-wise annual reports of People in Centre Consulting Services Pvt. Ltd., available for download."
+  jsonLd={reportsJsonLd}
 >
 
 <div class="reports-page">
