@@ -1,14 +1,21 @@
 ---
-import heroImg from "../assets/hero.webp";
+import heroImg from "../assets/hero-optimized.webp";
 
 const base = import.meta.env.BASE_URL;
 ---
 
 <section class="hero">
-  <div
-    class="hero-bg"
-    style={`background-image: url(${heroImg.src});`}
-  >
+  <div class="hero-bg">
+    <img
+      src={heroImg.src}
+      alt=""
+      width="1920"
+      height="1124"
+      fetchpriority="high"
+      loading="eager"
+      decoding="async"
+      class="hero-bg-image"
+    />
     <div class="hero-overlay"></div>
 
     <div class="hero-content">
@@ -83,11 +90,20 @@ const base = import.meta.env.BASE_URL;
   .hero-bg {
     position: relative;
     min-height: 74vh;
-    background-size: cover;
-    background-position: center;
+    overflow: hidden;
     display: flex;
     align-items: center;
     justify-content: center;
+  }
+
+  .hero-bg-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: 0;
   }
 
   .hero-overlay {

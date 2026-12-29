@@ -1,0 +1,72 @@
+[
+  {
+    "original_mime": "/png",
+    "original_size": 19736,
+    "new_file": "image-000.png",
+    "new_size": 14800,
+    "original_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABwgAAAJYCAYAAAB2JbLWAAAACXBIWXMAAFxGAABcRgEUlENBAAAIGW..."
+  },
+  {
+    "original_mime": "/jpeg",
+    "original_size": 439028,
+    "new_file": "image-001.webp",
+    "new_size": 329271,
+    "original_uri": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAgAAYABgAAD//gAPTGF2YzYzLjEuMTAxAP/bAEMACAgICQgJCwsLCwsLDQwND..."
+  },
+  {
+    "original_mime": "/jpeg",
+    "original_size": 312008,
+    "new_file": "image-002.webp",
+    "new_size": 234006,
+    "original_uri": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAgAAAQABAAD/4gxYSUNDX1BST0ZJTEUAAQEAAAxITGlubwIQAABtbnRyUkdCI..."
+  },
+  {
+    "original_mime": "/jpeg",
+    "original_size": 417272,
+    "new_file": "image-003.webp",
+    "new_size": 312953,
+    "original_uri": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAgAAAQABAAD/4gxYSUNDX1BST0ZJTEUAAQEAAAxITGlubwIQAABtbnRyUkdCI..."
+  },
+  {
+    "original_mime": "/jpeg",
+    "original_size": 312008,
+    "new_file": "image-004.webp",
+    "new_size": 234006,
+    "original_uri": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAgAAAQABAAD/4gxYSUNDX1BST0ZJTEUAAQEAAAxITGlubwIQAABtbnRyUkdCI..."
+  },
+  {
+    "original_mime": "/jpeg",
+    "original_size": 285792,
+    "new_file": "image-005.webp",
+    "new_size": 214342,
+    "original_uri": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAgAAAQABAAD/4gxYSUNDX1BST0ZJTEUAAQEAAAxITGlubwIQAABtbnRyUkdCI..."
+  },
+  {
+    "original_mime": "/jpeg",
+    "original_size": 286968,
+    "new_file": "image-006.webp",
+    "new_size": 215226,
+    "original_uri": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAgAAAQABAAD/4gIoSUNDX1BST0ZJTEUAAQEAAAIYYXBwbAQAAABtbnRyUkdCI..."
+  },
+  {
+    "original_mime": "/jpeg",
+    "original_size": 214968,
+    "new_file": "image-007.webp",
+    "new_size": 161226,
+    "original_uri": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAgAAAQABAAD//gAPTGF2YzYzLjEuMTAxAP/bAEMACAgICQgJCwsLCwsLDQwND..."
+  },
+  {
+    "original_mime": "/jpeg",
+    "original_size": 502184,
+    "new_file": "image-008.webp",
+    "new_size": 376638,
+    "original_uri": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAgAAlgCWAAD//gAPTGF2YzYzLjEuMTAxAP/bAEMACAgICQgJCwsLCwsLDQwND..."
+  },
+  {
+    "original_mime": "/png",
+    "original_size": 19736,
+    "new_file": "image-009.png",
+    "new_size": 14800,
+    "original_uri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABwgAAAJYCAYAAAB2JbLWAAAACXBIWXMAAFxGAABcRgEUlENBAAAIGW..."
+  }
+]
